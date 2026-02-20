@@ -1,0 +1,18 @@
+# ── Runtime dependencies for the PROFAR Streamlit app ───────────────────── #
+# These are the packages required by app.py and all modules it imports.
+# Pinned to the versions used during development.
+
+streamlit==1.54.0
+numpy==2.3.2
+pandas==2.3.3
+matplotlib==3.10.5
+seaborn==0.13.2
+plotly==6.5.2
+rapidfuzz==3.14.3
+
+# ── Offline data-prep scripts only (not needed by the live app) ────────── #
+# fetch_actuals.py uses pybaseball to pull stats from Baseball Reference.
+# seager_analysis.py uses scipy for correlation tests.
+# Uncomment these if you run those scripts locally.
+# pybaseball==2.2.7
+# scipy==1.15.3

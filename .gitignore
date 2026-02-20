@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files not needed by the live app
+data/match_review.csv
+data/*.xlsx
+
+# Offline analysis charts (generated locally)
+charts/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Windows junk
+NUL
+Thumbs.db
+Desktop.ini
